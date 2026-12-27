@@ -2,6 +2,8 @@
 
 # Logoly — online logo generator
 
+[简体中文](README.zh-CN.md) · **English**
+
 ![](https://img.shields.io/badge/Deployed%20on-Vercel-9cf) ![GitHub last commit](https://img.shields.io/github/last-commit/bestony/logoly.svg) ![GitHub issues](https://img.shields.io/github/issues/bestony/logoly.svg) ![GitHub stars](https://img.shields.io/github/stars/bestony/logoly.svg?style=social)
 
 **Create stylized text logos in your browser, customize their appearance, and export the result.**
@@ -32,6 +34,10 @@ This repository is a copy of the upstream [bestony/logoly](https://github.com/be
 2. edit the text in the box
 3. change color & font size as you like
 4. click the **Export** button to download the image
+
+## Local example and troubleshooting
+
+After `npm run dev`, open the URL printed by Vite. The checked-in routes are `/`, `/vertical-ph`, `/onlyfans`, and `/about` (see the router). Use a text-only example such as “Hello” / “World”, select a layout, adjust size and colors, and use Export to save PNG or SVG. Expect a stylized downloadable logo. If exporting fails, check browser download permissions and font/resources loading, then preview the production build locally with `npm run build` and `npm run preview`. No live site, account or hosted deployment is required. The source includes analytics integration; do not claim that every use is fully offline.
 
 ## Upstream TODO (historical)
 
